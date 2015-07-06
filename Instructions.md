@@ -1,8 +1,8 @@
 ## Webstats Installation
 
 1. Download the webstats __here__!
-2. Upload the _webstats_ folder to your webspace.
-3. Open the _config.inc.php_ in the _includes_ folder and insert you database settings!
+2. Upload the `webstats` folder to your webspace.
+3. Open the `config.inc.php` in the `includes` folder and insert you database settings!
 4. Follow the __Webstats Integration__ OR __Webstats Extrasite__ instruction.  
 Or you can use the __API__ for own styling, too!
 
