@@ -1,0 +1,24 @@
+## Webstats Installation
+
+1. Download the webstats __here__!
+2. Upload the _webstats_ folder to your webspace.
+3. Open the _config.inc.php_ in the _includes_ folder and insert you database settings!
+4. Follow the __Webstats Integration__ OR __Webstats Extrasite__ instruction.  
+Or you can use the __API__ for own styling, too!
+
+### Webstats Integration
+
+__Insert the following code to an existing webpage__  
+Be sure you edit the path if needed!
+```php
+<?php 
+require_once('./webstats/bedwarsrel-webstats.php');
+$webstats = new BedwarsWebstats();
+$webstats->view(false);
+?>
+```
+
+### Webstats Extrasite
+
+__You just have to upload the folder to a webspace__  
+Then you can open [http://yoursite.com/webstats/index.php](http://yoursite.com/webstats/index.php) and watch the cool webstats :)
