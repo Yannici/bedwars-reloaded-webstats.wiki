@@ -4,7 +4,7 @@
 2. Upload the `webstats` folder to your webspace.
 3. Open the `config.inc.php` in the `includes` folder and insert you database settings and the correct path to the webstats folder on your webspace!
 4. Follow the __Webstats Integration__ OR __Webstats Extrasite__ instruction.  
-Or you can use the [__API__](https://github.com/Yannici/bedwars-reloaded-webstats/wiki/API)for own styling, too!
+Or you can use the [__API__](https://github.com/Yannici/bedwars-reloaded-webstats/wiki/API) for own styling or coding, too!
 
 ### Webstats Integration
 
