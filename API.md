@@ -4,6 +4,6 @@ Yeah, it's not really an API, but a class library. But you can use it within you
 
 The full api documentation you can find [__here__](http://mc.yannici.de/BedwarsRel/webstats/docs/api/)!  
 
-For a example you can see the `index.php` and `bedwars-webstats.php`. There you can figure out how to correctly initialize the webstats-injector etc.  
+For an example you can see the `index.php` and `bedwars-webstats.php`. There you can figure out how to correctly initialize the webstats-injector etc.  
 
 To get an idea how to display the webstats, see the `stats.php` file in `templates` folder.
