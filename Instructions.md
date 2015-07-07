@@ -1,6 +1,6 @@
 ## Webstats Installation
 
-1. Download the webstats __here__!
+1. Download the webstats [__here__](http://mc.yannici.de/BedwarsRel/downloads/bedwars-reloaded-webstats.zip)!
 2. Upload the `webstats` folder to your webspace.
 3. Open the `config.inc.php` in the `includes` folder and insert you database settings!
 4. Follow the __Webstats Integration__ OR __Webstats Extrasite__ instruction.  
