@@ -21,4 +21,4 @@ $webstats->view(false);
 ### Webstats Extrasite
 
 __You just have to upload the folder to a webspace__  
-Then you can open [http://yoursite.com/webstats/index.php](http://yoursite.com/webstats/index.php) and watch the cool webstats :)
+Then you can open eg. [http://yoursite.com/webstats/index.php](http://yoursite.com/webstats/index.php) and watch the cool webstats :)
