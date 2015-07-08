@@ -14,7 +14,7 @@ Be sure you edit the path if needed!
 <?php 
 require_once('./webstats/bedwarsrel-webstats.php');
 $webstats = new BedwarsWebstats();
-$webstats->view(false);
+$webstats->view(true);
 ?>
 ```
 
